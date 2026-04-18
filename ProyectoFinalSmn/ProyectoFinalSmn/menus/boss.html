@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Hugo Boss</title>
+    <link rel="stylesheet" href="../estilos/estilos.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🧢 Hugo Boss</h1>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="nike.html">Nike</a></li>
+                <li><a href="adidas.html">Adidas</a></li>
+                <li><a href="jordan.html">Jordan</a></li>
+                <li><a href="boss.html">Hugo Boss</a></li>
+                <li><a href="newera.html">New Era</a></li>
+                <li><a href="../carrito.html">🛒 Carrito</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="productos">
+
+        <div class="producto">
+            <img src="../img/boss.jpg">
+            <h3>Gorra Hugo Boss Negra</h3>
+            <p>$50.000</p>
+            <input type="number" min="1" value="1" id="n1">
+            <button onclick="agregarCarrito('Hugo Boss Negra',50000,'n1','img/boss.jpg')">Agregar</button>
+            <button onclick="comprarDirecto('Hugo Boss Negra')">Comprar</button>
+        </div>
+
+    </div>
+
+    <script src="../js/app.js"></script>
+
+</body>
+
+</html>

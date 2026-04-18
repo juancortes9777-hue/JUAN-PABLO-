@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Carrito</title>
+
+    <link rel="stylesheet" href="estilos/estilos.css">
+    <script src="js/app.js"></script>
+
+    <style>
+        .contenedor-carrito {
+            display: flex;
+            gap: 20px;
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 10px;
+        }
+        
+        .lista-productos {
+            flex: 2;
+        }
+        
+        .resumen {
+            flex: 1;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        
+        .item {
+            display: flex;
+            gap: 15px;
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            align-items: center;
+        }
+        
+        .item img {
+            width: 100px;
+        }
+        
+        .item-info {
+            flex: 1;
+        }
+        
+        .cantidad {
+            width: 60px;
+        }
+        
+       .btn-eliminar{
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+    border: 2px solid #ffffff;
+    color: #3f4140;
+
+    border-radius: 50%; /* 👈 clave */
+    cursor: pointer;
+
+    font-size: 18px;
+
+    transition: all 0.3s ease;
+}
+
+/* HOVER */
+.btn-eliminar:hover{
+    background: #807f7f;
+    color: rgb(181, 181, 181);
+    transform: scale(1.1);
+}
+
+/* CLICK */
+.btn-eliminar:active{
+    transform: scale(0.95);
+}
+        
+        .total {
+            font-size: 18px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1 style="text-align:center;">🛒 Carrito</h1>
+
+    <div class="contenedor-carrito">
+
+        <div class="lista-productos" id="lista"></div>
+
+        <div class="resumen">
+            <h3>Resumen</h3>
+
+            <p>Total productos: <span id="totalProductos">0</span></p>
+            <p>Total a pagar:</p>
+            <p class="total" id="totalPrecio">$0</p>
+
+            <button class="btn-comprar" onclick="comprarTodo()">Finalizar compra</button>
+            <button class="btn-carrito" onclick="vaciarCarrito()">Vaciar carrito</button>
+
+        </div>
+
+    </div>
+    <script src="js/app.js"></script>
+
+    
+<button onclick="window.location.href='index.html'">
+Seguir comprando
+</button>
+</body>
+
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda Oficial</title>
+
+    <link rel="stylesheet" href="estilos/estilos.css">
+    <script src="js/app.js"></script>
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="header-top">
+            <div class="logo">🧢 PREMIUMCAPS STORE BY SMN</div>
+
+            <div class="cart">
+                <a href="carrito.html">🛒 <span id="contador" class="contador">0</span></a>
+            </div>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="menus/nike.html">Nike</a></li>
+                <li><a href="menus/adidas.html">Adidas</a></li>
+                <li><a href="menus/jordan.html">Jordan</a></li>
+                <li><a href="menus/boss.html">Hugo Boss</a></li>
+                <li><a href="menus/newera.html">New Era</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <div class="contenedor-buscador">
+
+        <input type="text" id="buscador" placeholder="Buscar gorras..." onkeyup="buscarProducto()">
+
+        <span class="limpiar" onclick="limpiarBusqueda()">✖</span>
+
+        <div id="sugerencias"></div>
+
+    </div>
+
+    <p id="sinResultados" style="text-align:center; display:none;">
+        No se encontraron productos
+    </p>
+    <div class="productos">
+
+
+        <div class="producto">
+            <img src="img/nike.jpg">
+            <p class="marca">NIKE</p>
+            <h3>Gorra Nike Negra En Descuento!!!</h3>
+            <p class="precio">$90.950</p>
+            <input type="number" id="p1" value="1">
+            <button onclick="agregarCarrito('Nike Negra En Descuento!!!',90950,'p1','img/nike.jpg')">Agregar</button>
+            <button class="btn-comprar" onclick="comprarDirecto('Nike Negra En Descuento!!!')">Comprar</button>
+        </div>
+
+        <div class="producto">
+            <img src="img/nike2.jpg">
+            <p class="marca">NIKE</p>
+            <h3>Gorra Nike Negra (Plana) En Descuento!!</h3>
+            <p class="precio">$70.950</p>
+            <input type="number" id="p2" value="1">
+            <button class="btn-carrito" onclick="agregarCarrito('Nike Negra (Plana) En Descuento!!',70950,'p2','img/nike2.jpg')">Agregar</button>
+            <button class="btn-comprar" onclick="comprarDirecto('Nike Negra (Plana) En Descuento!!')">Comprar</button>
+        </div>
+
+        <div class="producto">
+            <img src="img/adidas.jpg">
+            <p class="marca">ADIDAS</p>
+            <h3>Gorra Adidas Negra En Descuento!!!</h3>
+            <p class="precio">$69.900</p>
+            <input type="number" id="p3" value="1">
+            <button class="btn-carrito" onclick="agregarCarrito('Adidas Negra En Descuento!!!',69900,'p3','img/adidas.jpg')">Agregar</button>
+            <button class="btn-comprar" onclick="comprarDirecto('Adidas Negra En Descuento!!!')">Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="img/adidas2.jpg">
+            <p class="marca">ADIDAS</p>
+            <h3>Gorra Adidas Negra (Plana) En Descuento!!!</h3>
+            <p class="precio">$69.900</p>
+            <input type="number" id="p4" value="1">
+            <button class="btn-carrito" onclick="agregarCarrito('Adidas Negra (Plana) En Descuento!!!',69900,'p4','img/adidas2.jpg')">Agregar</button>
+            <button class="btn-comprar" onclick="comprarDirecto('Adidas Negra (Plana) En Descuento!!!')">Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="img/adidas3.jpg">
+            <p class="marca">ADIDAS</p>
+            <h3>Gorra Adidas Colaboracion Real Madrid (Plana) En Descuento!!!</h3>
+            <p class="precio">$79.900</p>
+            <input type="number" id="p5" value="1">
+            <button class="btn-carrito" onclick="agregarCarrito('Adidas Colaboracion Real Madrid (Plana) En Descuento!!!',79900,'p5','img/adidas3.jpg')">Agregar</button>
+            <button class="btn-comprar" onclick="comprarDirecto('Adidas Colaboracion Real Madrid (Plana) En Descuento!!!')">Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="img/adidas4.jpg">
+            <p class="marca">ADIDAS</p>
+            <h3>Gorra Adidas Blanca En Descuento!!!</h3>
+            <p class="precio">$69.900</p>
+            <input type="number" id="p6" value="1">
+            <button class="btn-carrito" onclick="agregarCarrito('Adidas Blanca En Descuento!!!',69900,'p6','img/adidas4.jpg')">Agregar</button>
+            <button class="btn-comprar" onclick="comprarDirecto('Adidas Blanca En Descuento!!!')">Comprar</button>
+        </div>
+
+        <div class="producto">
+            <img src="img/adidas5.jpg">
+            <p class="marca">ADIDAS</p>
+            <h3>Gorra Adidas Azul (Plana) En Descuento!!!</h3>
+            <p class="precio">$69.900</p>
+            <input type="number" id="p7" value="1">
+            <button class="btn-carrito" onclick="agregarCarrito('Adidas Azul (Plana) En Descuento!!!',69900,'p7','img/adidas5.jpg')">Agregar</button>
+            <button class="btn-comprar" onclick="comprarDirecto('Adidas Azul (Plana) En Descuento!!!')">Comprar</button>
+        </div>
+
+    </div>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,361 @@
+/* =========================
+   RESET GLOBAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f6f6f6;
+    color: #111;
+}
+
+
+/* =========================
+   HEADER PREMIUM
+========================= */
+
+header {
+    background: linear-gradient(to right, #000, #1a1a1a);
+    color: white;
+    padding: 15px 40px;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.cart a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    margin-top: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #ccc;
+    font-weight: 500;
+    position: relative;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #e60023;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+
+/* =========================
+   BUSCADOR
+========================= */
+
+
+/* CONTENEDOR */
+
+.contenedor-buscador {
+    position: relative;
+    width: 320px;
+    margin: 20px auto;
+}
+
+
+/* INPUT */
+
+#buscador {
+    width: 100%;
+    padding: 12px 40px 12px 15px;
+    border-radius: 30px;
+    border: none;
+    background: #eee;
+    outline: none;
+}
+
+
+/* BOTON LIMPIAR */
+
+.limpiar {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    cursor: pointer;
+    color: gray;
+}
+
+
+/* SUGERENCIAS */
+
+#sugerencias {
+    position: absolute;
+    top: 45px;
+    width: 100%;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    display: none;
+    z-index: 100;
+}
+
+.sugerencia {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.sugerencia:hover {
+    background: #f0f0f0;
+}
+
+
+/* =========================
+   GRID PRODUCTOS PREMIUM
+========================= */
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 10px;
+}
+
+
+/* =========================
+   CARD MODERNA
+========================= */
+
+.producto {
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.producto:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+
+/* =========================
+   IMAGEN CON EFECTO
+========================= */
+
+.producto img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    transition: 0.3s;
+}
+
+.producto:hover img {
+    transform: scale(1.05);
+}
+
+
+/* =========================
+   TEXTO
+========================= */
+
+.marca {
+    font-size: 12px;
+    color: #888;
+    margin-top: 10px;
+}
+
+.producto h3 {
+    font-size: 15px;
+    margin: 5px 0;
+}
+
+.precio {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+
+/* =========================
+   INPUT CANTIDAD
+========================= */
+
+.producto input {
+    width: 60px;
+    padding: 6px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+
+/* =========================
+   BOTONES PREMIUM
+========================= */
+
+button {
+    width: 100%;
+    padding: 10px;
+    border-radius: 30px;
+    border: none;
+    margin-top: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+
+/* carrito */
+
+.btn-carrito {
+    background: #111;
+    color: white;
+}
+
+.btn-carrito:hover {
+    background: #333;
+}
+
+
+/* comprar */
+
+.btn-comprar {
+    background: #e60023;
+    color: white;
+}
+
+.btn-comprar:hover {
+    background: #b8001c;
+}
+
+
+/* =========================
+   WHATSAPP FLOAT
+========================= */
+
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px 18px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+
+/* =========================
+   CARRITO PREMIUM
+========================= */
+
+.item {
+    display: flex;
+    gap: 15px;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.item:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.item img {
+    width: 90px;
+}
+
+.item-info {
+    flex: 1;
+}
+
+.cantidad {
+    width: 60px;
+}
+
+.btn-eliminar {
+    background: red;
+    color: white;
+    border-radius: 50%;
+    padding: 8px;
+}
+.producto {
+    transition: 0.3s;
+}
+
+.producto:hover {
+    transform: scale(1.05);
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+    .header-top {
+        flex-direction: column;
+        gap: 10px;
+    }
+    nav ul {
+        flex-wrap: wrap;
+    }
+    .buscador {
+        width: 90%;
+    }
+}
+.whatsapp{
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background: green;
+    color: white;
+    font-size: 24px;
+    padding: 10px;
+    border-radius: 50%;
+}
+.item{
+    transition: all 0.3s ease;
+}
